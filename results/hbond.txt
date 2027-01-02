@@ -1,0 +1,9 @@
+Finding intermodel H-bonds
+Finding intramodel H-bonds
+Constraints relaxed by 0.4 angstroms and 20 degrees
+Models used:
+	1 1m17
+
+1 H-bonds
+H-bonds (donor, acceptor, hydrogen, D..A dist, D-H..A dist):
+/A MET 769 N  /A AQ4 999 N2  no hydrogen  2.699  N/A

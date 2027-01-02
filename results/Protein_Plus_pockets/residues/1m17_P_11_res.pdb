@@ -1,0 +1,67 @@
+HEADER	Output of DoGSiteScorer by A. Volkamer
+HEADER	Pocket 11 with 61 binding site atoms written.
+HEADER	References: 
+HEADER	A. Volkamer et al. Analyzing the topology of active sites: on the prediction of pockets and subpockets. J. Chem. Inf. Model. 2010,50(11), 2041-52
+HEADER	A. Volkamer et al. Combining global and local measures for structure-based druggability predictions. J. Chem. Inf. Model. 2012,52,360-372
+HEADER	Geometric pocket center at  24.82  25.36  56.01 with max radius 8.09
+ATOM   1446  C   ILE A 854      27.862  22.255  51.036  0.00  0.00           C
+ATOM   1447  O   ILE A 854      28.216  22.946  51.999  0.00  0.00           O
+ATOM   1450  CG2 ILE A 854      29.173  24.211  49.294  0.00  0.00           C
+ATOM   1452  N   LYS A 855      26.611  21.845  50.854  0.00  0.00           N
+ATOM   1453  CA  LYS A 855      25.547  22.256  51.748  0.00  0.00           C
+ATOM   1454  C   LYS A 855      25.541  21.690  53.171  0.00  0.00           C
+ATOM   1455  O   LYS A 855      24.616  21.959  53.944  0.00  0.00           O
+ATOM   1456  CB  LYS A 855      24.203  22.075  51.064  0.00  0.00           C
+ATOM   1457  CG  LYS A 855      24.028  23.035  49.880  0.00  0.00           C
+ATOM   1461  N   TRP A 856      26.568  20.912  53.514  0.00  0.00           N
+ATOM   1462  CA  TRP A 856      26.697  20.351  54.848  0.00  0.00           C
+ATOM   1463  C   TRP A 856      28.013  20.733  55.478  0.00  0.00           C
+ATOM   1464  O   TRP A 856      28.292  20.331  56.608  0.00  0.00           O
+ATOM   1475  N   MET A 857      28.828  21.511  54.775  0.00  0.00           N
+ATOM   1476  CA  MET A 857      30.119  21.864  55.327  0.00  0.00           C
+ATOM   1477  C   MET A 857      30.305  23.203  55.994  0.00  0.00           C
+ATOM   1478  O   MET A 857      29.684  24.194  55.629  0.00  0.00           O
+ATOM   1480  CG  MET A 857      30.973  21.963  52.865  0.00  0.00           C
+ATOM   1518  CD1 ILE A 862      30.735  25.939  51.995  0.00  0.00           C
+ATOM   1621  CD1 TRP A 874      27.470  23.349  58.716  0.00  0.00           C
+ATOM   1622  CD2 TRP A 874      28.516  25.168  59.511  0.00  0.00           C
+ATOM   1623  NE1 TRP A 874      27.005  24.440  58.016  0.00  0.00           N
+ATOM   1624  CE2 TRP A 874      27.629  25.567  58.495  0.00  0.00           C
+ATOM   1626  CZ2 TRP A 874      27.483  26.903  58.120  0.00  0.00           C
+ATOM   1628  CH2 TRP A 874      28.249  27.832  58.780  0.00  0.00           C
+ATOM   1656  CG1 VAL A 878      22.499  20.390  56.706  0.00  0.00           C
+ATOM   1657  CG2 VAL A 878      24.045  21.908  57.927  0.00  0.00           C
+ATOM   1752  CB  PRO A 890      20.193  22.013  53.364  0.00  0.00           C
+ATOM   1762  CD2 TYR A 891      21.889  25.116  52.086  0.00  0.00           C
+ATOM   1763  CE1 TYR A 891      21.842  27.363  53.708  0.00  0.00           C
+ATOM   1764  CE2 TYR A 891      22.697  25.171  53.227  0.00  0.00           C
+ATOM   1765  CZ  TYR A 891      22.677  26.289  54.030  0.00  0.00           C
+ATOM   1766  OH  TYR A 891      23.519  26.334  55.127  0.00  0.00           O
+ATOM   1819  CG1 ILE A 899      25.308  26.427  48.835  0.00  0.00           C
+ATOM   1820  CG2 ILE A 899      26.475  26.843  51.002  0.00  0.00           C
+ATOM   1821  CD1 ILE A 899      23.909  26.883  49.223  0.00  0.00           C
+ATOM   1847  CG  LEU A 903      26.769  29.341  54.317  0.00  0.00           C
+ATOM   1848  CD1 LEU A 903      27.669  28.119  54.316  0.00  0.00           C
+ATOM   1849  CD2 LEU A 903      25.754  29.235  55.428  0.00  0.00           C
+ATOM   1875  O   GLU A 907      23.708  31.787  56.860  0.00  0.00           O
+ATOM   1882  CA  ARG A 908      21.528  30.338  57.847  0.00  0.00           C
+ATOM   1883  C   ARG A 908      20.252  29.618  57.515  0.00  0.00           C
+ATOM   1885  CB  ARG A 908      21.752  30.313  59.356  0.00  0.00           C
+ATOM   1886  CG  ARG A 908      23.137  30.772  59.789  0.00  0.00           C
+ATOM   1887  CD  ARG A 908      24.252  29.854  59.273  0.00  0.00           C
+ATOM   1892  N   LEU A 909      20.169  28.336  57.852  0.00  0.00           N
+ATOM   1893  CA  LEU A 909      18.967  27.573  57.552  0.00  0.00           C
+ATOM   1896  CB  LEU A 909      19.190  26.069  57.774  0.00  0.00           C
+ATOM   1897  CG  LEU A 909      20.062  25.393  56.698  0.00  0.00           C
+ATOM   1898  CD1 LEU A 909      20.346  23.927  57.021  0.00  0.00           C
+ATOM   1899  CD2 LEU A 909      19.360  25.494  55.356  0.00  0.00           C
+ATOM   2036  CB  TRP A 927      25.463  27.442  61.932  0.00  0.00           C
+ATOM   2037  CG  TRP A 927      24.792  26.160  61.532  0.00  0.00           C
+ATOM   2038  CD1 TRP A 927      25.390  24.946  61.346  0.00  0.00           C
+ATOM   2039  CD2 TRP A 927      23.389  25.950  61.319  0.00  0.00           C
+ATOM   2040  NE1 TRP A 927      24.450  23.991  61.042  0.00  0.00           N
+ATOM   2041  CE2 TRP A 927      23.212  24.576  61.020  0.00  0.00           C
+ATOM   2042  CE3 TRP A 927      22.262  26.783  61.364  0.00  0.00           C
+ATOM   2043  CZ2 TRP A 927      21.950  24.010  60.762  0.00  0.00           C
+ATOM   2044  CZ3 TRP A 927      20.986  26.217  61.108  0.00  0.00           C
+ATOM   2045  CH2 TRP A 927      20.850  24.845  60.811  0.00  0.00           C

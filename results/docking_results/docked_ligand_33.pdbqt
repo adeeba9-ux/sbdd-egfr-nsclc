@@ -1,0 +1,82 @@
+MODEL 1
+REMARK VINA RESULT:    -9.161      0.000      0.000
+REMARK INTER + INTRA:         -15.141
+REMARK INTER:                 -13.982
+REMARK INTRA:                  -1.159
+REMARK UNBOUND:                -1.159
+REMARK  Name = 
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_9  and  C_17
+REMARK    2  A    between atoms: N_10  and  CA_14
+REMARK    3  A    between atoms: C_11  and  C_21
+REMARK    4  A    between atoms: C_12  and  CA_14
+REMARK    5  A    between atoms: CA_14  and  CB_28
+REMARK    6  A    between atoms: CD_15  and  CG_32
+REMARK    7  A    between atoms: C_21  and  N_22
+REMARK    8  A    between atoms: N_22  and  C_31
+REMARK    9  A    between atoms: CB_28  and  CG_32
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N   UNK A   0      23.682   3.624  49.856  0.00  0.00    -0.342 N 
+ATOM      2  H   UNK A   0      22.782   3.995  49.709  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   6
+ATOM      3  C   UNK A   0      27.160   5.677  48.603  0.00  0.00    +0.037 A 
+ATOM      4  C   UNK A   0      25.928   6.334  48.577  0.00  0.00    -0.048 A 
+ATOM      5  C   UNK A   0      27.209   4.345  49.017  0.00  0.00    -0.048 A 
+ATOM      6  C   UNK A   0      24.789   4.327  49.378  0.00  0.00    +0.027 A 
+ATOM      7  C   UNK A   0      24.762   5.666  48.978  0.00  0.00    -0.040 A 
+ATOM      8  C   UNK A   0      26.038   3.688  49.413  0.00  0.00    -0.040 A 
+BRANCH   3   9
+ATOM      9  C   UNK A   0      28.431   6.339  48.191  0.00  0.00    +0.245 C 
+ATOM     10  N   GLU A   1      29.562   6.004  48.900  0.00  0.00    -0.298 N 
+ATOM     11  O   UNK A   0      28.447   7.119  47.246  0.00  0.00    -0.270 OA
+ATOM     12  H   GLU A   1      29.480   5.437  49.701  0.00  0.00    +0.000 HD
+BRANCH  10  13
+ATOM     13  CA  GLU A   1      30.887   6.473  48.487  0.00  0.00    +0.121 C 
+BRANCH  13  14
+ATOM     14  C   GLU A   1      31.630   5.335  47.769  0.00  0.00    +0.325 C 
+ATOM     15  O   GLU A   1      31.981   4.316  48.592  0.00  0.00    -0.479 OA
+ATOM     16  OXT GLU A   1      31.906   5.275  46.582  0.00  0.00    -0.249 OA
+ENDBRANCH  13  14
+BRANCH  13  17
+ATOM     17  CB  GLU A   1      31.702   6.973  49.694  0.00  0.00    -0.014 C 
+BRANCH  17  18
+ATOM     18  CG  GLU A   1      31.901   8.489  49.682  0.00  0.00    +0.047 C 
+BRANCH  18  19
+ATOM     19  CD  GLU A   1      30.706   9.209  49.130  0.00  0.00    +0.305 C 
+ATOM     20  OE1 GLU A   1      30.948   9.775  47.935  0.00  0.00    -0.481 OA
+ATOM     21  OE2 GLU A   1      29.603   9.266  49.647  0.00  0.00    -0.251 OA
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH  13  17
+ENDBRANCH  10  13
+ENDBRANCH   3   9
+ENDBRANCH   1   6
+BRANCH   1  22
+ATOM     22  C   UNK A   0      23.820   2.351  50.571  0.00  0.00    +0.030 C 
+BRANCH  22  31
+ATOM     23  C   UNK A   0      24.585   0.825  53.476  0.00  0.00    +0.142 A 
+ATOM     24  C   UNK A   0      25.562   1.751  53.671  0.00  0.00    +0.126 A 
+ATOM     25  N   UNK A   0      26.099  -0.851  54.529  0.00  0.00    -0.176 NA
+ATOM     26  C   UNK A   0      24.806  -0.497  54.204  0.00  0.00    +0.298 A 
+ATOM     27  N   UNK A   0      26.705   1.403  54.348  0.00  0.00    -0.315 N 
+ATOM     28  N   UNK A   0      23.432   1.116  52.720  0.00  0.00    -0.261 N 
+ATOM     29  C   UNK A   0      26.962   0.101  54.620  0.00  0.00    +0.195 A 
+ATOM     30  N   UNK A   0      25.447   3.042  53.180  0.00  0.00    -0.327 N 
+ATOM     31  C   UNK A   0      23.341   2.443  52.043  0.00  0.00    +0.062 C 
+ATOM     32  C   UNK A   0      22.431   0.204  52.419  0.00  0.00    +0.207 C 
+ATOM     33  O   UNK A   0      23.858  -1.218  54.497  0.00  0.00    -0.264 OA
+ATOM     34  C   UNK A   0      24.114   3.532  52.815  0.00  0.00    +0.031 C 
+ATOM     35  N   UNK A   0      28.244  -0.137  54.986  0.00  0.00    -0.329 N 
+ATOM     36  O   UNK A   0      21.462   0.446  51.704  0.00  0.00    -0.279 OA
+ATOM     37  H   UNK A   0      27.338   2.101  54.635  0.00  0.00    +0.000 HD
+ATOM     38  H   UNK A   0      26.240   3.616  53.077  0.00  0.00    +0.000 HD
+ATOM     39  H   UNK A   0      28.531  -1.053  55.205  0.00  0.00    +0.000 HD
+ATOM     40  H   UNK A   0      28.888   0.605  55.034  0.00  0.00    +0.000 HD
+ENDBRANCH  22  31
+ENDBRANCH   1  22
+TORSDOF 9
+ENDMDL

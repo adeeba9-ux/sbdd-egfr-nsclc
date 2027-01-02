@@ -1,0 +1,8 @@
+1. Go to Wizard -> Measurement.
+2. Click the atom at the absolute left edge of your ligand, then click the atom at the absolute right edge. PyMOL will draw a dotted line showing the distance (e.g., 10.5 Å).
+3. Add 10 to that number \(\rightarrow \) size_x = 21.
+4. Repeat this by clicking the top and bottom atoms for your Y-axis (e.g., 9.0 Å). Add 10 \(\rightarrow \) size_y = 19.
+5. Repeat this by clicking the front and back atoms for your Z-axis (e.g., 10.0 Å). Add 10 \(\rightarrow \) size_z = 20. 
+
+
+how to find box from center!!!

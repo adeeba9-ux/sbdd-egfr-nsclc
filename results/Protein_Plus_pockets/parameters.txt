@@ -1,0 +1,4 @@
+Ligand: AQ4_A_999
+Selected chain: all
+Binding site prediction granularity: Properties and druggability
+Analysis detail: Pocket(s)

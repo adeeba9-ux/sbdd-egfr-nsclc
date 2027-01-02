@@ -1,0 +1,66 @@
+HEADER	Output of DoGSiteScorer by A. Volkamer
+HEADER	Pocket 7 with 60 binding site atoms written.
+HEADER	References: 
+HEADER	A. Volkamer et al. Analyzing the topology of active sites: on the prediction of pockets and subpockets. J. Chem. Inf. Model. 2010,50(11), 2041-52
+HEADER	A. Volkamer et al. Combining global and local measures for structure-based druggability predictions. J. Chem. Inf. Model. 2012,52,360-372
+HEADER	Geometric pocket center at  36.59  -2.77  41.82 with max radius 11.18
+ATOM    207  C   PHE A 699      29.797   2.714  42.961  0.00  0.00           C
+ATOM    208  O   PHE A 699      30.824   2.165  43.355  0.00  0.00           O
+ATOM    217  CA  GLY A 700      28.740   0.605  42.369  0.00  0.00           C
+ATOM    397  CA  LEU A 723      31.980  -1.644  42.502  0.00  0.00           C
+ATOM    398  C   LEU A 723      31.444  -2.353  41.252  0.00  0.00           C
+ATOM    400  CB  LEU A 723      33.402  -1.147  42.236  0.00  0.00           C
+ATOM    401  CG  LEU A 723      34.080  -0.347  43.351  0.00  0.00           C
+ATOM    402  CD1 LEU A 723      35.577  -0.251  43.073  0.00  0.00           C
+ATOM    403  CD2 LEU A 723      33.445   1.035  43.491  0.00  0.00           C
+ATOM    404  N   ARG A 724      31.470  -1.653  40.118  0.00  0.00           N
+ATOM    405  CA  ARG A 724      30.997  -2.209  38.848  0.00  0.00           C
+ATOM    406  C   ARG A 724      31.902  -3.370  38.402  0.00  0.00           C
+ATOM    407  O   ARG A 724      33.056  -3.469  38.832  0.00  0.00           O
+ATOM    408  CB  ARG A 724      30.944  -1.110  37.771  0.00  0.00           C
+ATOM    409  CG  ARG A 724      30.270  -1.520  36.453  0.00  0.00           C
+ATOM    426  C   ALA A 726      35.989  -3.278  36.683  0.00  0.00           C
+ATOM    427  O   ALA A 726      35.437  -2.589  37.549  0.00  0.00           O
+ATOM    428  CB  ALA A 726      35.204  -2.832  34.341  0.00  0.00           C
+ATOM    430  CA  THR A 727      38.153  -3.156  37.807  0.00  0.00           C
+ATOM    431  C   THR A 727      38.641  -1.718  37.613  0.00  0.00           C
+ATOM    433  CB  THR A 727      39.382  -4.091  37.970  0.00  0.00           C
+ATOM    434  OG1 THR A 727      38.940  -5.446  38.127  0.00  0.00           O
+ATOM    435  CG2 THR A 727      40.203  -3.688  39.202  0.00  0.00           C
+ATOM    436  N   SER A 728      38.446  -0.898  38.645  0.00  0.00           N
+ATOM    437  CA  SER A 728      38.878   0.497  38.624  0.00  0.00           C
+ATOM    438  C   SER A 728      40.155   0.604  39.469  0.00  0.00           C
+ATOM    439  O   SER A 728      40.294  -0.076  40.494  0.00  0.00           O
+ATOM    440  CB  SER A 728      37.775   1.415  39.174  0.00  0.00           C
+ATOM    463  N   ASN A 732      39.530   1.011  43.771  0.00  0.00           N
+ATOM    464  CA  ASN A 732      39.888  -0.194  44.504  0.00  0.00           C
+ATOM    467  CB  ASN A 732      40.809  -1.061  43.650  0.00  0.00           C
+ATOM    468  CG  ASN A 732      41.126  -2.384  44.303  0.00  0.00           C
+ATOM    469  OD1 ASN A 732      40.402  -3.374  44.118  0.00  0.00           O
+ATOM    496  CD1 ILE A 735      35.185  -1.353  46.396  0.00  0.00           C
+ATOM    504  CD2 LEU A 736      40.814  -2.819  48.598  0.00  0.00           C
+ATOM    670  CA  LEU A 758      38.247 -10.664  47.820  0.00  0.00           C
+ATOM    671  C   LEU A 758      37.824 -11.392  46.550  0.00  0.00           C
+ATOM    673  CB  LEU A 758      39.710 -10.959  48.162  0.00  0.00           C
+ATOM    674  CG  LEU A 758      40.290 -10.165  49.340  0.00  0.00           C
+ATOM    676  CD2 LEU A 758      40.294  -8.646  49.083  0.00  0.00           C
+ATOM    677  N   THR A 759      36.977 -10.744  45.761  0.00  0.00           N
+ATOM    678  CA  THR A 759      36.477 -11.320  44.519  0.00  0.00           C
+ATOM    679  C   THR A 759      37.213 -10.638  43.367  0.00  0.00           C
+ATOM    680  O   THR A 759      38.379 -10.283  43.507  0.00  0.00           O
+ATOM    685  CA  SER A 760      37.153  -9.809  41.083  0.00  0.00           C
+ATOM    686  C   SER A 760      37.433  -8.400  41.602  0.00  0.00           C
+ATOM    687  O   SER A 760      38.503  -7.829  41.375  0.00  0.00           O
+ATOM    690  N   THR A 761      36.442  -7.863  42.312  0.00  0.00           N
+ATOM    691  CA  THR A 761      36.518  -6.554  42.960  0.00  0.00           C
+ATOM    692  C   THR A 761      36.211  -6.823  44.430  0.00  0.00           C
+ATOM    693  O   THR A 761      35.461  -7.754  44.768  0.00  0.00           O
+ATOM    694  CB  THR A 761      35.479  -5.533  42.415  0.00  0.00           C
+ATOM    695  OG1 THR A 761      34.155  -6.078  42.515  0.00  0.00           O
+ATOM    696  CG2 THR A 761      35.785  -5.165  40.963  0.00  0.00           C
+ATOM    697  N   VAL A 762      36.817  -6.032  45.302  0.00  0.00           N
+ATOM    698  CA  VAL A 762      36.612  -6.190  46.729  0.00  0.00           C
+ATOM    700  O   VAL A 762      34.583  -4.896  46.603  0.00  0.00           O
+ATOM    701  CB  VAL A 762      37.641  -5.358  47.511  0.00  0.00           C
+ATOM    702  CG1 VAL A 762      37.561  -3.908  47.085  0.00  0.00           C
+ATOM    703  CG2 VAL A 762      37.428  -5.511  49.011  0.00  0.00           C

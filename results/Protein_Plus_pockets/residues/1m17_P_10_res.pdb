@@ -1,0 +1,39 @@
+HEADER	Output of DoGSiteScorer by A. Volkamer
+HEADER	Pocket 10 with 33 binding site atoms written.
+HEADER	References: 
+HEADER	A. Volkamer et al. Analyzing the topology of active sites: on the prediction of pockets and subpockets. J. Chem. Inf. Model. 2010,50(11), 2041-52
+HEADER	A. Volkamer et al. Combining global and local measures for structure-based druggability predictions. J. Chem. Inf. Model. 2012,52,360-372
+HEADER	Geometric pocket center at   7.82   5.72  63.29 with max radius 5.40
+ATOM    820  CD2 TYR A 777      12.245   6.533  59.620  0.00  0.00           C
+ATOM    821  CE1 TYR A 777      11.483   3.907  59.195  0.00  0.00           C
+ATOM    822  CE2 TYR A 777      11.380   5.917  60.513  0.00  0.00           C
+ATOM    823  CZ  TYR A 777      10.998   4.601  60.295  0.00  0.00           C
+ATOM    824  OH  TYR A 777      10.119   3.984  61.160  0.00  0.00           O
+ATOM    855  O   HIS A 781       6.030   9.559  59.433  0.00  0.00           O
+ATOM    856  CB  HIS A 781       7.734   7.452  58.423  0.00  0.00           C
+ATOM    857  CG  HIS A 781       7.904   6.062  57.880  0.00  0.00           C
+ATOM    859  CD2 HIS A 781       7.109   4.965  57.966  0.00  0.00           C
+ATOM    880  CA  ASN A 784       3.915   8.974  62.091  0.00  0.00           C
+ATOM    881  C   ASN A 784       5.193   9.144  62.910  0.00  0.00           C
+ATOM    882  O   ASN A 784       5.564   8.250  63.681  0.00  0.00           O
+ATOM    883  CB  ASN A 784       3.832   7.512  61.616  0.00  0.00           C
+ATOM    887  N   ILE A 785       5.882  10.267  62.734  0.00  0.00           N
+ATOM    888  CA  ILE A 785       7.112  10.496  63.475  0.00  0.00           C
+ATOM    891  CB  ILE A 785       8.250  10.919  62.533  0.00  0.00           C
+ATOM    892  CG1 ILE A 785       8.606   9.748  61.607  0.00  0.00           C
+ATOM    893  CG2 ILE A 785       9.466  11.321  63.330  0.00  0.00           C
+ATOM    894  CD1 ILE A 785       9.490  10.135  60.435  0.00  0.00           C
+ATOM    895  N   GLY A 786       6.879  11.000  65.816  0.00  0.00           N
+ATOM    918  CB  TYR A 789      11.001   8.993  66.880  0.00  0.00           C
+ATOM    919  CG  TYR A 789      10.392   7.671  67.290  0.00  0.00           C
+ATOM    920  CD1 TYR A 789       9.295   7.610  68.142  0.00  0.00           C
+ATOM    921  CD2 TYR A 789      10.902   6.482  66.804  0.00  0.00           C
+ATOM    922  CE1 TYR A 789       8.723   6.389  68.493  0.00  0.00           C
+ATOM    923  CE2 TYR A 789      10.344   5.261  67.148  0.00  0.00           C
+ATOM    924  CZ  TYR A 789       9.259   5.218  67.989  0.00  0.00           C
+ATOM    925  OH  TYR A 789       8.732   3.989  68.321  0.00  0.00           O
+ATOM    961  CZ2 TRP A 793      13.289   7.677  63.829  0.00  0.00           C
+ATOM    963  CH2 TRP A 793      12.732   8.678  63.070  0.00  0.00           C
+ATOM   1207  CA  PRO A 824      12.948   3.112  64.373  0.00  0.00           C
+ATOM   1210  CB  PRO A 824      11.430   3.010  64.443  0.00  0.00           C
+ATOM   1211  CG  PRO A 824      11.149   1.840  63.524  0.00  0.00           C
